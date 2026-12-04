@@ -1,12 +1,13 @@
 # ch3n.log
 
-一个后端工程师的个人站，记录技术、读书和旅行，也放一些常用资源。
+一个后端工程师的个人站，记录技术、读书、旅行和平时反复查的一些概念，也放一些常用资源。
 
 - 站点：<https://w2ch3n.github.io/>
 - 技术栈：Hugo 0.168（extended）+ [PaperMod](https://github.com/adityatelange/hugo-PaperMod)
 - 源码仓库：[`w2ch3n/personal-blog-papermod`](https://github.com/w2ch3n/personal-blog-papermod)，源码在 `main`
 - 部署仓库：[`w2ch3n/w2ch3n.github.io`](https://github.com/w2ch3n/w2ch3n.github.io)，只保留 `master` 构建产物
 - 推送 `main` 后，Actions 构建并把 `public/` 推送到部署仓库的 `master`，GitHub Pages 从 `master` 发布。
+- 编辑约定：[`AGENTS.md`](AGENTS.md)
 
 ## 本地预览
 
@@ -87,6 +88,7 @@ captions:
 照片按文件名排序，`cover.jpg` 作为封面，不会出现在照片墙里。照片墙用本地自带的 PhotoSwipe，点击可以看大图。建议长边压到 1600px、JPEG 质量 80 左右，原图不要提交到仓库。
 
 旅行列表按年份分组，每条显示日期、标题、地点和封面；点进去是这次旅行写下的日记，下面是照片墙。旅行的 `date` 决定它在时间线上的位置。
+多日行程可以加 `endDate`，例如 `date: 2026-10-02`、`endDate: 2026-10-04`，时间线会显示成 `10.02–10.04`。
 
 ## 照片怎么处理
 
@@ -114,6 +116,20 @@ magick 原图.jpg -auto-orient -resize '1600x1600>' -strip -quality 82 01.jpg
 HEIC 照片先转成 JPEG；在浏览器里也可以用 [Squoosh](https://squoosh.app/) 本地压缩，不会上传图片。
 
 照片提交进 Git 后，即使以后删掉，历史里仍然会保留。所以第一次提交前就压好，不要先传原图再后悔。
+
+## 加概念
+
+一个概念一个 page bundle：
+
+```text
+content/concepts/wuxian-yijin/
+└── index.md
+```
+
+- 标题直接用词本身，例如“五险一金”；
+- `description` 写一句话，列表页会用到；
+- 正文建议先写“一句话”，再写细节、自己的误解、什么时候会用到；
+- 政策、比例类内容写清楚最后整理日期和官方来源。
 
 ## 加资源
 

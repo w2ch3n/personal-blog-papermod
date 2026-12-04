@@ -21,7 +21,7 @@
       note: 读完之后真正留下来的那几句话。
 
 - category: 工具
-  description: 搭这个站和平时写东西会用到的东西。
+  description: 搭站、写东西、查资料和日常会用到的工具。第三方服务请自行判断。
   items:
     - title: Hugo
       author: gohugoio
@@ -29,18 +29,120 @@
       license: Apache-2.0
       link: https://gohugo.io/
       note: 构建快，适合长期维护的个人站。
-    - title: Stack
-      author: CaiJimmy
+    - title: PaperMod
+      author: adityatelange
       format: Hugo 主题
-      license: GPL-3.0
-      link: https://stack.jimmycai.com/
-      note: 这个站正在用的主题，克制、耐看。
+      license: MIT
+      link: https://github.com/adityatelange/hugo-PaperMod
+      note: 这个站正在用的主题，单栏、克制。
     - title: Excalidraw
       author: Excalidraw
       format: 在线白板
       license: MIT
       link: https://excalidraw.com/
       note: 画架构草图很快，手绘风格不抢内容。
+    - title: DeepSeek
+      author: 深度求索
+      format: 对话
+      license: 免费 + 付费
+      link: https://chat.deepseek.com/
+      note: 日常问答、代码和推理。
+    - title: DeepSeek API 平台
+      author: 深度求索
+      format: API 平台
+      license: 按量计费
+      link: https://platform.deepseek.com/usage
+      note: 查用量、余额和 API Key，需要登录。
+    - title: 通义千问
+      author: 阿里云
+      format: 对话
+      license: 免费 + 付费
+      link: https://chat.qwen.ai/
+      note: 长文档、代码和日常问答。
+    - title: 腾讯 AI Studio
+      author: 腾讯
+      format: 对话 / 开发
+      license: 免费 + 付费
+      link: https://aistudio.tencent.com/
+      note: 混元模型、提示词和开发调试。
+    - title: ChatGPT
+      author: OpenAI
+      format: 对话
+      license: 免费 + 付费
+      link: https://chatgpt.com/
+      note: 通用对话和代码助手。
+    - title: Grok
+      author: xAI
+      format: 对话
+      license: 免费 + 付费
+      link: https://grok.com/
+      note: xAI 的对话产品。
+    - title: Google AI Studio
+      author: Google
+      format: 提示调试 / API
+      license: 免费 + 付费
+      link: https://aistudio.google.com/
+      note: Gemini 的提示调试和 API 入口。
+    - title: OpenRouter
+      author: OpenRouter
+      format: API 聚合
+      license: 按量计费
+      link: https://openrouter.ai/
+      note: 一个 key 调多家模型，适合比较价格。
+    - title: ZenMux
+      author: ZenMux
+      format: API 聚合
+      license: 按量计费
+      link: https://zenmux.ai/
+      note: 统一 API，多模型路由。
+    - title: 302.AI
+      author: 302.AI
+      format: API 聚合 / 应用
+      license: 按量计费
+      link: https://302.ai/
+      note: 按量付费的模型 API 和应用平台。
+    - title: AIHubMix
+      author: AIHubMix
+      format: API 聚合
+      license: 按量计费
+      link: https://aihubmix.com/?lang=zh-CN
+      note: 一个 API 接多种模型。
+    - title: AIHot
+      author: AIHot
+      format: AI 资讯
+      license: 免费
+      link: https://aihot.news/
+      note: AI 新闻和产品动态。
+    - title: claude.dev
+      author: 社区博客
+      format: 技术博客
+      license: 免费
+      link: https://claude.dev/
+      note: Claude 开发者社区博客，不是 Anthropic 官方站。
+    - title: 中证红利低波指数
+      author: 中证指数
+      format: 指数资料
+      license: 公开
+      link: "https://www.csindex.com.cn/#/indices/family/detail?indexCode=H30269"
+      note: H30269 的成分、走势和编制方案。
+    - title: Whoer
+      author: Whoer
+      format: 网络检查
+      license: 免费
+      link: https://whoer.net/zh
+      note: 查看 IP、DNS、时区和指纹暴露情况。
+    - title: PriceAI 代充比价
+      author: 第三方
+      format: 代充比价
+      license: 第三方服务
+      link: https://priceai.cc/products/chatgpt-plus-recharge
+      note: 第三方 ChatGPT Plus 代充比价；注意账号、支付和合规风险。
+    - title: YToo
+      author: 第三方
+      format: 网络服务
+      license: 第三方服务
+      link: https://y-too.net/
+      note: 第三方跨区域网络服务；注意合规、隐私和可用性风险。
 
 - category: 课程
   description: 看过或者打算看的公开课。

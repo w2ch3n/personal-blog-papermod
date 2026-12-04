@@ -17,22 +17,30 @@
             <h2 class="timeline-year-label">{{ .Key }}</h2>
             {{- range .Pages }}
                 {{- $trip := . -}}
+                {{- $end := .Params.endDate -}}
+                {{- $cover := false -}}
+                {{- with $trip.Params.cover -}}
+                    {{- with .image -}}
+                        {{- with $trip.Resources.GetMatch . -}}{{- $cover = . -}}{{- end -}}
+                    {{- end -}}
+                {{- end -}}
                 <a class="timeline-entry" href="{{ .RelPermalink }}">
-                    <time class="timeline-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "01.02" }}</time>
+                    <time class="timeline-date" datetime="{{ .Date.Format "2006-01-02" }}">
+                        {{- .Date.Format "01.02" -}}
+                        {{- with $end }}–{{ (time.AsTime .).Format "01.02" }}{{ end -}}
+                    </time>
                     <div class="timeline-main">
                         <h3>{{ .Title }}</h3>
                         {{- with .Params.location }}
                             <p class="timeline-location">{{ . }}</p>
                         {{- end }}
                     </div>
-                    <div class="timeline-cover">
-                        {{- with $trip.Params.cover.image }}
-                            {{- with $trip.Resources.GetMatch . }}
-                                {{- $thumb := .Fill "160x120" }}
-                                <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="{{ $trip.Title }}" loading="lazy">
-                            {{- end }}
-                        {{- end }}
-                    </div>
+                    {{- with $cover }}
+                        <div class="timeline-cover">
+                            {{- $thumb := .Fill "160x120" }}
+                            <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="{{ $trip.Title }}" loading="lazy">
+                        </div>
+                    {{- end }}
                 </a>
             {{- end }}
         </section>
